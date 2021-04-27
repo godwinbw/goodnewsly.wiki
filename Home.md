@@ -5,7 +5,7 @@ proposal presentation -> https://docs.google.com/presentation/d/1QGnCFa2Eo_ZB-Ch
 final project presentation -> https://docs.google.com/presentation/d/1uESSjWNdnJZphYYlzcPVnwVYzDfNhyohn9BUgQvT4Hc/edit?usp=sharing
 
 
-Daily Cadence (goal is 30 minutes or less)
+## Daily Cadence (goal is 30 minutes or less)
 
 zoom link -> [https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJHc1JZQT09](https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJHc1JZQT09)
 
@@ -15,15 +15,21 @@ zoom link -> [https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJH
 * Thur - 11 am
 * Fri - 2pm
 * Sat - 4pm
+* Sun - 4pm
 
-Team Member contact info:
+## Team Member contact info:
 
 Bryan Godwin
-godwin.bryan.w@gmail.com
-(512) 297-9032
+* godwin.bryan.w@gmail.com
+* (512) 297-9032
 
+Mark Moore
+* msmo1960@gmail.com
+* (214) 616-3316
 
-* Sun - 4pm
+Tim Kuramshin
+* kuramtim@gmail.com
+
 
 
 

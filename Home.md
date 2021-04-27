@@ -7,13 +7,13 @@ final project presentation -> https://docs.google.com/presentation/d/1uESSjWNdnJ
 
 Daily Cadence (goal is 30 minutes or less)
 
-Mon - 11 am
-Tue - 11 am
-Wed - 12:30 pm
-Thur - 11 am
-Fri - 2pm
-Sat - 4pm
-Sun - 4pm
+* Mon - 11 am
+* Tue - 11 am
+* Wed - 12:30 pm
+* Thur - 11 am
+* Fri - 2pm
+* Sat - 4pm
+* Sun - 4pm
 
 
 

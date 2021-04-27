@@ -15,6 +15,14 @@ zoom link -> [https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJH
 * Thur - 11 am
 * Fri - 2pm
 * Sat - 4pm
+
+Team Member contact info:
+
+Bryan Godwin
+godwin.bryan.w@gmail.com
+(512) 297-9032
+
+
 * Sun - 4pm
 
 

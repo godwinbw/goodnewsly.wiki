@@ -5,7 +5,18 @@ proposal presentation -> https://docs.google.com/presentation/d/1QGnCFa2Eo_ZB-Ch
 final project presentation -> https://docs.google.com/presentation/d/1uESSjWNdnJZphYYlzcPVnwVYzDfNhyohn9BUgQvT4Hc/edit?usp=sharing
 
 
-Daily Cadence
+Daily Cadence (goal is 30 minutes or less)
+
+Mon - 11 am
+Tue - 11 am
+Wed - 12:30 pm
+Thur - 11 am
+Fri - 2pm
+Sat - 4pm
+Sun - 4pm
+
+
+
 
 
 

@@ -7,6 +7,8 @@ final project presentation -> https://docs.google.com/presentation/d/1uESSjWNdnJ
 
 Daily Cadence (goal is 30 minutes or less)
 
+zoom link -> [https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJHc1JZQT09](https://us02web.zoom.us/j/82843584016?pwd=Qkw3NmlBM25hUXVsbEMzTGJHc1JZQT09)
+
 * Mon - 11 am
 * Tue - 11 am
 * Wed - 12:30 pm

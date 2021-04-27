@@ -5,4 +5,7 @@ proposal presentation -> https://docs.google.com/presentation/d/1QGnCFa2Eo_ZB-Ch
 final project presentation -> https://docs.google.com/presentation/d/1uESSjWNdnJZphYYlzcPVnwVYzDfNhyohn9BUgQvT4Hc/edit?usp=sharing
 
 
+Daily Cadence
+
+
 
